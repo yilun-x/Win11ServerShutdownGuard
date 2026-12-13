@@ -1,0 +1,5 @@
+# Compiled binaries & logs
+*.exe
+*.pdb
+*.log
+*.dat
