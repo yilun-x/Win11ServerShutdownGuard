@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
@@ -15,6 +15,11 @@ using System.Windows.Media;
 using Microsoft.Win32;
 using Wpf = System.Windows.Controls;
 using WinForms = System.Windows.Forms;
+
+[assembly: AssemblyVersion("2.0.0.0")]
+[assembly: AssemblyFileVersion("2.0.0.0")]
+[assembly: AssemblyInformationalVersion("2.0.0")]
+[assembly: AssemblyProduct("Win11 Server Shutdown Guard")]
 
 namespace Win11ServerShutdownGuard
 {

@@ -1,8 +1,8 @@
-# Win11 Server Shutdown Guard
+# Win11 Server Shutdown Guard v2.0.0
 
 Keep a Windows 11 home server, shared workstation, or long-running job online when someone presses the power button by mistake. The guard hides common power controls and lets you shut down or restart from the system tray with a password.
 
-[Download source ZIP](https://github.com/yilun-x/Win11ServerShutdownGuard/archive/refs/heads/main.zip) · [Installation and removal](INSTALL.md) · [Help and troubleshooting](HELP.md) · [MIT license](LICENSE)
+[Download v2.0.0 installer](https://github.com/yilun-x/Win11ServerShutdownGuard/releases/download/v2.0.0/Win11ServerShutdownGuard_Setup.exe) · [Installation and removal](INSTALL.md) · [Help and troubleshooting](HELP.md) · [MIT license](LICENSE)
 
 ## Screenshots
 
@@ -20,12 +20,12 @@ Right-click the blue shield to shut down or restart, change your password, or vi
 
 ## Quick start
 
-1. On Windows 11, extract the **source ZIP** linked above. Run `Setup.bat` and approve the administrator prompt.
+1. On Windows 11, open `Win11ServerShutdownGuard_Setup.exe` and approve the administrator prompt. The installer is unsigned.
 2. Choose a language and select **Install**. The wizard builds the app locally using the .NET Framework 4.x compiler.
 3. On first use, set a shutdown password of at least four characters. Review the options and select **Save & Enable Protection**. Windows Explorer may restart.
 4. To shut down or restart, save your work first. Right-click the shield, choose **Authorized Shut down** or **Authorized Restart**, and confirm with your shutdown password. The action starts immediately.
 
-For a single-file installer, [build the setup executable](INSTALL.md#build-a-single-file-installer). The [v1.0.0 release](https://github.com/yilun-x/Win11ServerShutdownGuard/releases/tag/v1.0.0) uses the older setup process.
+You can also [install from source](INSTALL.md#install-from-source) or [build the installer](INSTALL.md#build-a-single-file-installer). The [v1.0.0 release](https://github.com/yilun-x/Win11ServerShutdownGuard/releases/tag/v1.0.0) uses the older setup process.
 
 ## How protection works
 

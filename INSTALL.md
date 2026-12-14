@@ -8,6 +8,10 @@ The current version uses a graphical setup wizard. For the original portable ZIP
 - Record your power button, sleep button, lid, timeout, and shutdown policy settings. The guard does not back them up.
 - If you are upgrading, exit the old guard first. Setup stops running copies of `ServerShutdownGuard.exe`. Existing settings and the shutdown password may carry over.
 
+## Install from the v2.0.0 release
+
+Open the [v2.0.0 release](https://github.com/yilun-x/Win11ServerShutdownGuard/releases/tag/v2.0.0) and download `Win11ServerShutdownGuard_Setup.exe` under **Assets**. The installer is unsigned. Verify the download, open it, approve the administrator prompt, and follow steps 3 and 4 below.
+
 ## Install from source
 
 1. [Download the source ZIP](https://github.com/yilun-x/Win11ServerShutdownGuard/archive/refs/heads/main.zip) and extract the entire archive.
